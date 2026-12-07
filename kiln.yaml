@@ -6,9 +6,9 @@ theme: cyberdream
 # font: inter
 # url: ""
 name: "Brent Sprangers"
-input: ./Website
+input: ./CustomWebsite
 output: ./public
-mode: default
+mode: custom
 # layout: default
 # flat-urls: false
 # disable-toc: false

@@ -1,0 +1,9 @@
+{{ define "post_card" }}
+<div class="card">
+	<h3>
+		<a href="{{ .Permalink }}">{{ .Page | get "Title" }}</a>
+	</h3>
+	<small>{{ .Page | get "Date" }}</small>
+	<p>{{ .Page | get "Summary" }}</p>
+</div>
+{{ end }}

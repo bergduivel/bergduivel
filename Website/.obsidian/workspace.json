@@ -13,10 +13,10 @@
             "state": {
               "type": "local-web-page-view",
               "state": {
-                "file": "Archief/steenweg.html"
+                "file": "Archief/projecten.html"
               },
               "icon": "globe",
-              "title": "steenweg"
+              "title": "projecten"
             }
           }
         ]
@@ -185,6 +185,10 @@
   },
   "active": "df9305a3fa7dab4b",
   "lastOpenFiles": [
+    "Archief/links.html",
+    "Archief/404.html",
+    "Archief/deurtegels.html",
+    "Archief/steenweg.html",
     "Index.md"
   ]
 }

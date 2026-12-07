@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ .Page | get "Title" }} | {{ .Site | env "site_name" }}</title>
+</head>
+<body>
+
+    <header>
+        <h1>{{ .Site | env "site_name" }}</h1>
+    </header>
+
+    <main>
+        <article>
+            <h1>{{ .Page | get "Title" }}</h1>
+            <p class="meta">By {{ .Site | env "author_name" }} on {{ .Page | get "Date" }}</p>
+
+            <div class="content">
+                {{ .Page | get "Content" }}
+            </div>
+        </article>
+
+        <hr>
+
+        <section class="recent-posts">
+            <h2>More to read</h2>
+            <div class="grid">
+                {{ range .Page | get "Siblings" | where_not "Title" (.Page | get "Title") | sort "date" "desc" | limit 3 }}
+                    {{ template "post_card" . }}
+                {{ end }}
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
