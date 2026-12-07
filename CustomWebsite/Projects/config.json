@@ -1,5 +1,5 @@
 {
-	"collection_name": "posts",
+	"collection_name": "Projects",
 	"title": "string",
 	"date": {
 		"type": "date",
