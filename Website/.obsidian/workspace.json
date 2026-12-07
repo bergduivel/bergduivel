@@ -11,10 +11,12 @@
             "id": "df9305a3fa7dab4b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nieuw tabblad"
+              "type": "local-web-page-view",
+              "state": {
+                "file": "Archief/steenweg.html"
+              },
+              "icon": "globe",
+              "title": "steenweg"
             }
           }
         ]
@@ -182,5 +184,7 @@
     }
   },
   "active": "df9305a3fa7dab4b",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "Index.md"
+  ]
 }
