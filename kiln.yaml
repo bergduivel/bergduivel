@@ -6,7 +6,7 @@ theme: cyberdream
 # font: inter
 # url: ""
 name: "Brent Sprangers"
-input: ./vault
+input: ./Website
 output: ./public
 mode: default
 # layout: default
