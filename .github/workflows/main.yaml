@@ -34,7 +34,7 @@ jobs:
 
       - name: Build Site
         # Replace the URL below with your actual GitHub Pages URL
-        run: ./kiln generate --url "https://bergduivel.github.io/bergduivel.github.io"
+        run: ./kiln generate --url "https://bergduivel.github.io"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
